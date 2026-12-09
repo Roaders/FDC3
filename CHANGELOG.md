@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Deprecated
 
 ### Fixed
+* Made the URL allow-list helpers in the `fdc3-security` tests compare origins rather than use prefix matching.
 
 ## [npm v3.0.1](https://github.com/finos/FDC3/compare/v3.0..v3.0.1) - 2026-12-09
 
